@@ -1,21 +1,20 @@
-### Olá! Sou o Pedro Henrique Rezende 👋
+<img src="assets/terminal.svg" width="100%" alt="Terminal session: Pedro Henrique Rezende, backend developer in training and Information Systems student in Vitória, Brazil. Stack: Python, FastAPI, SQL, pytest. Looking for a backend internship. Projects, 26 passing tests and education.">
 
-Estudante de **Sistemas de Informação** e técnico em **Informática para Internet**. Busco **estágio em desenvolvimento backend**.
+### Projects
 
-- 🔭 Destaque: **MedVest**, plataforma de estudos para vestibulandos, TCC com nota máxima ([site](https://github.com/anajuboechat/projetoint) · [app Android](https://github.com/anajuboechat/projetoint-mobile))
-- 📋 Projeto pessoal: [kanban-android-firebase](https://github.com/phnrezende/kanban-android-firebase), app de tarefas com login e dados por usuário no Firebase
-- 🌱 Estudando agora: desenvolvimento de APIs com Java e bancos de dados relacionais
-- 📍 Vitória, ES · aberto a vagas presenciais, híbridas ou remotas
-- 📫 phnrezende08@gmail.com · [LinkedIn](https://www.linkedin.com/in/pedro-henrique-rezende-543588373/)
+**[whatsapp-agro-ia](https://github.com/phnrezende/whatsapp-agro-ia)** · [live demo](https://whatsapp-agro-ia.vercel.app)<br>
+A WhatsApp assistant for farmers. It verifies the signature of every message, ignores duplicates, and unlocks access when the subscription is paid. Answers come only from technical documents. If the AI model goes down, it replies with the original excerpt.<br>
+`Python` `FastAPI` `SQLite` `26 pytest tests`
 
-**Tecnologias**
+**[medvest](https://github.com/anajuboechat/projetoint/tree/modelo_atualizado)** · [live site](https://medvest-five.vercel.app)<br>
+A study platform for Brazilian university entrance exams, built by a team of 4 as our final project. In 2026, on my own, I added spaced repetition to the flashcards, wrote browser tests, and cut the images from 5.6 MB to 0.9 MB.<br>
+`JavaScript` `Firebase` `Playwright`
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+**[kindle-claude2.0](https://github.com/phnrezende/kindle-claude2.0)**<br>
+Shows what Claude Code is doing on a Kindle while you read. A Python agent on the computer serves a small JSON over Wi-Fi, and a KOReader plugin draws the screen. Inspired by [kindle-claude](https://github.com/guithepc/kindle-claude).<br>
+`Lua` `Python`
+
+### Contact
+
+I'm looking for a **backend internship**: remote, hybrid, or on-site in Vitória.<br>
+Reach me on [LinkedIn](https://www.linkedin.com/in/pedro-henrique-rezende-543588373/) or at [phnrezende08@gmail.com](mailto:phnrezende08@gmail.com).
